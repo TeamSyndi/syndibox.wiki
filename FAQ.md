@@ -8,7 +8,7 @@ _A: You have a few options. You can grab the latest release from the `Release` t
 
 **Q: How do I use SyndiBox?**
 
-_A: Once you install SyndiBox and enable it in your project, you can search for the `SyndiBox` node by pressing `Ctrl + A` and searching for `SyndiBox`. When that node is selected in a scene, a side panel will allow you to fill in things like dialog, color, print speed, instant print, auto-advancement on dialog, etc._
+_A: Once you install SyndiBox and enable it in your project, you can search for the SyndiBox node by pressing `Ctrl + A` and searching for `SyndiBox`. When that node is selected in a scene, a side panel will allow you to fill in things like dialog, color, print speed, instant print, auto-advancement on dialog, etc._
 
 **Q: I have an existing SyndiBox node and want to add new dialog to it. How do I do that?**
 
