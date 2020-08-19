@@ -1,5 +1,6 @@
 ## Here are some frequently asked questions:
 
+***
 
 **Q: How do I install SyndiBox in Godot?**
 
@@ -11,7 +12,8 @@ _A: Once you install SyndiBox and enable it in your project, you can search for 
 
 **Q: I have an existing SyndiBox node and want to add new dialog to it. How do I do that?**
 
-_A: Admittedly, the way for now is a bit inefficient. What I find works is to assign the internal `strings` variable of the SyndiBox node to a string array containing your dialog, and then calling the node's internal `_ready()` function to "re-initialize" the node and grab the new dialog. An more user-friendly way to do this is planned, but for now, this works for me and hopefully works for you. Let me know if it doesn't.
+_A: Admittedly, the way for now is a bit inefficient. What I find works is to assign the internal `strings` variable of the SyndiBox node to a string array containing your dialog, and then calling the node's internal `_ready()` function to "re-initialize" the node and grab the new dialog. An more user-friendly way to do this is planned, but for now, this works for me and hopefully works for you. Let me know if it doesn't._
 
+***
 
 More questions will be added here when I notice questions that I receive significantly more than others, so keep checking back for any question you may have.
